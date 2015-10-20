@@ -16,9 +16,7 @@ This document describes how McGill Library leveraged their EZproxy service to im
 
 * We created a banner web page (which does not display to the user) but that redirects users to our survey mechanism.
 
-[Assessment Centre > MINES Implementation Documentation > MINES display.png]
 
-source file: MINES_display-2.pptx
 
 # Details on configuring EZproxy to direct users to survey mechanism
 
