@@ -1,1 +1,1 @@
-Welcome to the mines wiki!
+Welcome to the mines wiki!!
