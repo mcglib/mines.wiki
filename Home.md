@@ -24,17 +24,17 @@ source file: MINES_display-2.pptx
 
 ## How to enable banner for shibboleth users and excluded users
 
-Step 1: Create a file called "survey.txt" which contains the following text
+### Step 1: Create a file called "survey.txt" which contains the following text
 
     ExcludeIPBanner survey.htm
 
-Step 2: Modify these files 
-File	Modification
-scp.oclc.org:expert/ezproxy.cfg	
+### Step 2: Modify these files 
+
+**scp.oclc.org:expert/ezproxy.cfg**
 
 Under "IncludeIP 0.0.0.0-255.255.255.255", append the following line
 
-IncludeFile survey.txt
+    IncludeFile survey.txt
 
 scp.oclc.org:expert/shibuser.txt	
 
