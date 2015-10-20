@@ -16,7 +16,6 @@ This document describes how McGill Library leveraged their EZproxy service to im
 
 * We created a banner web page (which does not display to the user) but that redirects users to our survey mechanism.
 
-
 [Assessment Centre > MINES Implementation Documentation > MINES display.png]
 
 source file: MINES_display-2.pptx
@@ -25,9 +24,9 @@ source file: MINES_display-2.pptx
 
 ## How to enable banner for shibboleth users and excluded users
 
-Step1: Create a file called "survey.txt" which contains the following text
+Step 1: Create a file called "survey.txt" which contains the following text
 
-ExcludeIPBanner survey.htm
+    ExcludeIPBanner survey.htm
 
 Step 2: Modify these files 
 File	Modification
