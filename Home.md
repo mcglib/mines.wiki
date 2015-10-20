@@ -74,8 +74,8 @@ Additional considerations when implementing MINES with EZproxy Self Service:
 * Once all files are in place, push changes to preproduction. Upon receiving confirmation of changes for preproduction, use the preproduction EZproxy URL prefix to test resources on campus (check log files if necessary). Successful URL resolution confirms the preproduction server did not encounter problems with the changes.
 * When preproduction is functional, live production of MINES is now possible. If live MINES implementation is not yet desired, be sure to return the ezproxy.cfg and shibuser.txt files to their original states so the MINES/Banner process is not accidentally invoked if changes are made to regular database stanzas. Hashing-out the "IncludeFile survey.txt" and "Banner survey.htm" lines would suffice:
 
-     ezproxy.cfg #IncludeFile survey.txt
-     shibuser.txt #Banner survey.htm
+ezproxy.cfg #IncludeFile survey.txt
+shibuser.txt #Banner survey.htm
 
 Remember to push these changes back to preproduction
 
