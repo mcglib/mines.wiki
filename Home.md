@@ -4,17 +4,17 @@ This document describes how McGill Library leveraged their EZproxy service to im
 
 # EZproxy at McGill
 
-    McGill Library uses a OCLC-hosted implementation of EZproxy.
-    E-resources are proxied by adding the EZproxy prefix to the e-resource URL, ex: http://proxy.library.mcgill.ca/login?url=http://www.oxfordreference.com/  
-    Most access to e-resources occurs through a proxied URL. E-resource access is provided through our discovery layer (WorldCat Local) and through our web site (subject guides, resource pages, database a-z listing, etc), where all e-resource links are proxied. In addition, users using our link resolver to access e-resources through third-party vendor platforms (ex Google Scholar, ProQuest Central, etc) will also use proxied links.
-    EZproxy uses McGill Shibboleth service to authenticate users. However, EZproxy is configured so that users who are accessing e-resources from the campus network (defined as a set number of IP ranges that correspond to our campus network) are not prompted to authenticate and are passed through to the e-resource.
-    Most of our e-resources also use IP-authentication to provide access to users who are on the McGill network. This means that users can access e-resources without making use of a proxied URL by using bookmarks, search engines, etc to access the e-resource while on the McGill network.
+* McGill Library uses a OCLC-hosted implementation of EZproxy.
+* E-resources are proxied by adding the EZproxy prefix to the e-resource URL, ex: http://proxy.library.mcgill.ca/login?url=http://www.oxfordreference.com/  
+* Most access to e-resources occurs through a proxied URL. E-resource access is provided through our discovery layer (WorldCat Local) and through our web site (subject guides, resource pages, database a-z listing, etc), where all e-resource links are proxied. In addition, users using our link resolver to access e-resources through third-party vendor platforms (ex Google Scholar, ProQuest Central, etc) will also use proxied links.
+* EZproxy uses McGill Shibboleth service to authenticate users. However, EZproxy is configured so that users who are accessing e-resources from the campus network (defined as a set number of IP ranges that correspond to our campus network) are not prompted to authenticate and are passed through to the e-resource.
+* Most of our e-resources also use IP-authentication to provide access to users who are on the McGill network. This means that users can access e-resources without making use of a proxied URL by using bookmarks, search engines, etc to access the e-resource while on the McGill network.
 
 # Using EZproxy to implement the MINES survey
 
-    Using the 'banner' functionality in EZproxy to direct users to survey mechanism, one can configure EZproxy to display a 'banner' page at the start of each EZproxy session, i.e. whenever someone accesses a proxied resource for the first time during their current browser session. This banner is a standard web page that is typically used to display a welcome message, terms-of-use statements, or any other information that a Library may want users to view before continuing on to an e-resource.
+* Using the 'banner' functionality in EZproxy to direct users to survey mechanism, one can configure EZproxy to display a 'banner' page at the start of each EZproxy session, i.e. whenever someone accesses a proxied resource for the first time during their current browser session. This banner is a standard web page that is typically used to display a welcome message, terms-of-use statements, or any other information that a Library may want users to view before continuing on to an e-resource.
 
-    We created a banner web page (which does not display to the user) but that redirects users to our survey mechanism.
+* We created a banner web page (which does not display to the user) but that redirects users to our survey mechanism.
 
 
 [Assessment Centre > MINES Implementation Documentation > MINES display.png]
