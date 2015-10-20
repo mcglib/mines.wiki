@@ -16,6 +16,7 @@ This document describes how McGill Library leveraged their EZproxy service to im
 
 * We created a banner web page (which does not display to the user) but that redirects users to our survey mechanism.
 
+**INSERT IMAGE/FLOWCHART**
 
 
 # Details on configuring EZproxy to direct users to survey mechanism
