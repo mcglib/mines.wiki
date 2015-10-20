@@ -36,27 +36,27 @@ Under "IncludeIP 0.0.0.0-255.255.255.255", append the following line
 
     IncludeFile survey.txt
 
-scp.oclc.org:expert/shibuser.txt	
+**scp.oclc.org:expert/shibuser.txt**
 
 At the very first line of the file, prepend the following line
 
-Banner survey.htm
+    Banner survey.htm
 
 ## How to create the survey.htm file
 
 The following is the HTML code for the survey.htm file that we used. The file uses http refresh to redirect the user to our survey mechanism. Note that the file also escapes the resource URL before passing it through.
 
-<html>
-	<head>
-		<script type="text/javascript">
-			window.location="http://hostname/mines?url=" + escape("^C");
-		</script>
-		<meta http-equiv="refresh" content="0; url=http://hostname/mines?url=^C">
-	</head>
-	<body>
-		<a href="^C">Continue to resource</a>
-	</body>
-</html>
+`<html>`
+	`<head>`
+		`<script type="text/javascript">`
+			`window.location="http://hostname/mines?url=" + escape("^C");`
+		`</script>`
+		`<meta http-equiv="refresh" content="0; url=http://hostname/mines?url=^C">`
+	`</head>`
+	`<body>`
+		`<a href="^C">Continue to resource</a>`
+	`</body>`
+`</html>`
 
 ## How to load the survey.htm file onto the EZproxy server
 
